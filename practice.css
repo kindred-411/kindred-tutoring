@@ -1,0 +1,43 @@
+.problem-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.new-problem {
+  border: 0;
+  background: transparent;
+  color: #315b56;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+.ask-panel {
+  margin-top: 28px;
+  background: #e5efe1;
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.ask-panel h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  margin: 4px 0 0;
+}
+
+.ask-panel .chat-bar { margin-top: 16px; }
+
+.question-response {
+  min-height: 18px;
+  font-size: 13px;
+  color: #315b56;
+  margin: 12px 0 0;
+  line-height: 1.45;
+}
+
+@media (max-width: 700px) {
+  .problem-head { align-items: flex-start; flex-direction: column; gap: 5px; }
+}

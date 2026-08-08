@@ -1,0 +1,22 @@
+.lesson-subtitle { max-width: 600px; font-size: 16px; line-height: 1.5; color: #586860; margin: -21px 0 32px; }
+.primary-ask { margin-top: 0; padding: 28px; background: #dcebd8; }
+.ask-heading { display: flex; gap: 13px; align-items: center; }
+.ask-heading h2 { margin: 2px 0 0; }
+.primary-ask .chat-bar { margin-top: 22px; }
+.primary-ask .chat-bar input { font-size: 15px; }
+.suggestions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.suggestions button { border: 1px solid #9eafa0; background: #f8f5ed; color: #36544d; border-radius: 30px; padding: 8px 11px; font-size: 11px; }
+.explanation-card { margin-top: 20px; background: #fffdf8; border: 1px solid #e5ded0; border-radius: 15px; padding: 30px; box-shadow: 0 8px 22px rgba(47,47,34,.06); }
+.explanation-title { display: flex; justify-content: space-between; align-items: center; gap: 15px; }
+.student-question { font-family: "Playfair Display", serif; font-size: 22px; margin: 12px 0 22px; }
+.explanation-steps { display: grid; gap: 12px; }
+.explanation-step { display: grid; grid-template-columns: 31px 1fr; gap: 12px; align-items: start; padding: 15px; background: #f7f3e9; border-radius: 9px; font-size: 14px; line-height: 1.45; }
+.explanation-step b { display: grid; place-items: center; height: 31px; border-radius: 50%; background: #e6533c; color: #fff; font-size: 12px; }
+.explanation-step strong { font-size: 15px; }.explanation-step p { margin: 5px 0 9px; }.explanation-step code { display: block; background: #fffdf8; border-left: 3px solid #e6533c; padding: 8px 10px; color: #315b56; font-family: "DM Mono", monospace; font-size: 11px; line-height: 1.45; }
+.final-answer { margin-top: 5px; padding: 16px; border-radius: 9px; background: #244b47; color: #fff; font-size: 15px; }.final-answer strong { margin-left: 7px; }.final-answer span { display: block; color: #cedfd7; margin: 7px 0 0 24px; font-size: 12px; }
+.continue-button { margin-top: 20px; border: 0; background: #244b47; color: #fff; border-radius: 30px; padding: 12px 17px; font-weight: 600; }
+.practice-drawer { margin-top: 25px; border-top: 1px solid #ddd5c7; padding-top: 18px; }
+.practice-drawer summary { cursor: pointer; font-weight: 700; font-size: 14px; }
+.practice-drawer summary span { color: #e6533c; margin-left: 7px; }
+.practice-drawer .lesson-card { margin-top: 18px; }
+@media (max-width: 700px) { .lesson-subtitle { margin-top: -20px; }.primary-ask,.explanation-card { padding: 21px; }.explanation-title { align-items: flex-start; flex-direction: column; }.suggestions { display: grid; grid-template-columns: 1fr; }.suggestions button { text-align: left; } }

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kindred Study Space</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="study.css" />
+    <link rel="stylesheet" href="practice.css" />
+    <link rel="stylesheet" href="ask-first.css" />
+  </head>
+  <body>
+    <header class="study-header"><a class="brand" href="index.html"><span>k</span>indred</a><div class="session-state"><i></i> Your study session is active</div><a class="exit" href="index.html">Exit session</a></header>
+    <main class="study-layout">
+      <aside class="side-panel"><div class="bot-profile"><div class="bot-mark">∑</div><div><p>YOUR AI STUDY BOT</p><h2 id="bot-name">Newton</h2><span id="bot-subject">Mathematics guide</span></div></div><div class="progress"><div><span>Today’s progress</span><b>2 of 5 steps</b></div><div class="progress-track"><i></i></div></div><nav class="lesson-nav"><p>THIS SESSION</p><button class="complete"><i>✓</i> Understand the problem</button><button class="active"><i>2</i> Choose a starting point</button><button><i>3</i> Work it through</button><button><i>4</i> Check your thinking</button><button><i>5</i> Try one yourself</button></nav><button class="human-link" id="open-human">♡ Need a human guide?</button></aside>
+      <section class="lesson"><div class="lesson-top"><div><p class="eyebrow">YOUR PERSONAL STUDY SPACE</p><h1>What can I help you understand?</h1><p class="lesson-subtitle">Ask a question, paste a problem, or tell me where you got stuck. I’ll explain it one clear step at a time.</p></div></div><div class="ask-panel primary-ask"><div class="ask-heading"><div class="mini-bot">∑</div><div><p class="eyebrow">ASK NEWTON</p><h2>Let’s figure it out together.</h2></div></div><div class="chat-bar"><input id="question-input" placeholder="For example: How do I solve 2 + 5 divided by 5?" /><button id="ask-button" aria-label="Send question">↑</button></div><div class="question-response" aria-live="polite"></div><div class="suggestions"><button data-question="How do I solve 2 + 5 divided by 5?">Order of operations</button><button data-question="How do I solve 3x + 8 = 29?">Solve an equation</button><button data-question="Can you explain fractions?">Explain a concept</button></div></div><div class="explanation-card" id="explanation-card" hidden><div class="explanation-title"><p class="eyebrow">STEP-BY-STEP EXPLANATION</p><button class="hint-button" id="hint-button">✦ Give me a hint</button></div><p class="student-question" id="student-question"></p><div class="explanation-steps" id="explanation-steps"></div><button class="continue-button" id="continue-button">I understand — next step →</button></div><details class="practice-drawer"><summary>Want extra practice? <span>Try a random problem →</span></summary><div class="lesson-card"><div class="problem-head"><p class="problem-label">PRACTICE PROBLEM</p><button class="new-problem" id="new-problem">↻ New problem</button></div><p class="problem" id="problem-text">Solve for <em>x</em>: &nbsp; 3<em>x</em> + 8 = 29</p><div class="bot-message"><div class="mini-bot">∑</div><p id="bot-prompt">First, what number is being added to 3<em>x</em>?</p></div><div class="answers" id="answers"><button data-answer="Almost — look for the number after the plus sign.">8</button><button data-answer="Exactly. Let’s undo the +8 first.">3</button><button data-answer="Not quite — that’s the result on the other side.">29</button></div><p class="answer-feedback" aria-live="polite"></p></div></details></section>
+    </main>
+    <dialog id="human-modal"><button class="modal-close" aria-label="Close">×</button><p class="eyebrow">HUMAN SUPPORT REQUEST</p><h2>Let’s work through it together.</h2><p>Share what feels difficult and a learning guide will follow up with the best next step.</p><form id="human-form"><label>What do you need help with?<textarea rows="4" placeholder="I understand the formula, but I don’t know how to start…" required></textarea></label><button class="start-button" type="submit">Request human help →</button></form><div class="success-message" hidden><span>♡</span><h3>Request received.</h3><p>A learning guide will be in touch soon.</p></div></dialog>
+    <script src="study.js"></script>
+  </body>
+</html>
